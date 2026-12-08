@@ -3,7 +3,7 @@ module github.com/paroxity/portal
 go 1.26.0
 
 require (
-	github.com/df-mc/go-nethernet v1.0.26
+	github.com/df-mc/go-nethernet v1.0.27-0.20261104184408-4c06b550759d
 	github.com/go-gl/mathgl v1.2.0
 	github.com/google/uuid v1.6.0
 	github.com/mattn/go-colorable v0.1.16
@@ -11,7 +11,7 @@ require (
 	github.com/pion/webrtc/v4 v4.2.26
 	github.com/redis/go-redis/v9 v9.23.0
 	github.com/sandertv/go-raknet v1.15.2
-	github.com/sandertv/gophertunnel v1.63.0
+	github.com/sandertv/gophertunnel v1.64.0
 	github.com/scylladb/go-set v1.0.3-0.20200225121959-cc7b2070d91e
 	github.com/sirupsen/logrus v1.10.2
 	go.uber.org/atomic v1.12.0
