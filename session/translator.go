@@ -64,8 +64,6 @@ func (t *translator) translatePacket(pk packet.Packet) {
 		for i := range pk.EntityLinks {
 			pk.EntityLinks[i] = t.translateEntityLink(pk.EntityLinks[i])
 		}
-	case *packet.AddVolumeEntity:
-		pk.EntityRuntimeID = t.translateRuntimeID32(pk.EntityRuntimeID)
 	case *packet.AdventureSettings:
 		pk.PlayerUniqueID = t.translateUniqueID(pk.PlayerUniqueID)
 	case *packet.Animate:
@@ -167,8 +165,6 @@ func (t *translator) translatePacket(pk packet.Packet) {
 		}
 	case *packet.RemoveActor:
 		pk.EntityUniqueID = t.translateUniqueID(pk.EntityUniqueID)
-	case *packet.RemoveVolumeEntity:
-		pk.EntityRuntimeID = t.translateRuntimeID32(pk.EntityRuntimeID)
 	case *packet.Respawn:
 		pk.EntityRuntimeID = t.translateRuntimeID(pk.EntityRuntimeID)
 	case *packet.SetActorData:
